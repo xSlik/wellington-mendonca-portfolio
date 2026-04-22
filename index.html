@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Portfólio pessoal com informações sobre perfil, formação, projetos e contato."
+  >
+  <title>Wellington Mendonça | Portfólio Pessoal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container">
+        <nav class="navbar" aria-label="Principal">
+          <a class="brand" href="#inicio">
+            <img class="brand-photo" src="imagens/Icone.png" alt="Foto de Wellington Mendonça">
+            <span class="brand-text">Wellington Mendonça</span>
+          </a>
+
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Abrir menu de navegação"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-actions">
+            <ul class="nav-list" id="primary-menu">
+              <li><a href="#sobre">Sobre mim</a></li>
+              <li><a href="#formacao">Formação</a></li>
+              <li><a href="#portfolio">Portfólio</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema">
+              <span class="theme-toggle-text">Tema</span>
+              <span class="theme-toggle-icon" id="theme-icon">L</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Portfólio pessoal</p>
+            <h1>Wellington Mendonça</h1>
+            <p class="hero-subtitle">Estudante de Ciências da Computação</p>
+            <p class="hero-text">
+              Este site foi desenvolvido para apresentar um pouco sobre mim, minha formação,
+              alguns trabalhos e uma forma de contato.
+            </p>
+
+            <div class="hero-buttons">
+              <a class="button button-primary" href="#portfolio">Ver projetos</a>
+              <a class="button button-secondary" href="#contato">Entrar em contato</a>
+            </div>
+
+            <ul class="hero-highlights">
+              <li>Betim - MG</li>
+              <li>Interesse em Análise e desenvolvimento de sistemas</li>
+              <li>Estudos em HTML, CSS, JavaScript, Python</li>
+            </ul>
+          </div>
+
+          <aside class="hero-card" aria-label="Resumo profissional">
+            <div class="avatar">
+              <img src="imagens/Icone.png" alt="Foto de Wellington Mendonça">
+            </div>
+            <p class="card-label">Informações</p>
+            <h2>Dados principais</h2>
+
+            <dl class="hero-stats">
+              <div>
+                <dt>Curso</dt>
+                <dd>Ciências da Computação</dd>
+              </div>
+              <div>
+                <dt>Cidade</dt>
+                <dd>Betim-MG</dd>
+              </div>
+              <div>
+                <dt>E-mail</dt>
+                <dd>wbatistam@outlook.com</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container section-grid">
+          <div class="section-heading">
+            <p class="section-tag">Sobre mim</p>
+            <h2>Apresentação</h2>
+          </div>
+
+          <div class="content-card">
+            <p>
+              Meu nome é <strong>Wellington Mendonça</strong> e sou estudante de Ciências da
+              Computação. Tenho interesse na área de tecnologia, principalmente em desenvolvimento
+              web e de sistemas, e venho aprendendo por meio das aulas e de atividades práticas.
+            </p>
+            <p>
+              No meu tempo livre, gosto de acompanhar conteúdos sobre tecnologia, pesquisar novos
+              assuntos e praticar programação em exercícios simples. Busco sempre melhorar meus
+              conhecimentos e ganhar mais experiência na área.
+            </p>
+            <p>
+              Meu hobbie preferido é jogar videgame. Acompanho muito notícias da indústria para sempre ficar antenado sobre as novidades.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="formacao">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-tag">Formação</p>
+            <h2>Formação acadêmica</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-year">2024 - Atual</span>
+              <div class="timeline-body">
+                <h3>Bacharelado em Ciências da Computação</h3>
+                <p>Graduação em andamento</p>
+                <p>
+                  Curso voltado ao aprendizado de lógica de programação, algoritmos,
+                  desenvolvimento de software e fundamentos da computação.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-year">2024 - Atual</span>
+              <div class="timeline-body">
+                <h3>Estudos complementares em desenvolvimento web</h3>
+                <p>Prática com HTML5, CSS3 e JavaScript</p>
+                <p>
+                  Desenvolvimento de páginas simples, responsivas e com validação de formulário
+                  usando JavaScript.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <h3>Idiomas</h3>
+              <p>Português - nativo</p>
+              <p>Inglês - Intermediário </p>
+            </article>
+
+            <article class="skill-card">
+              <h3>Tecnologias</h3>
+              <p>HTML5, CSS3, JavaScript, Python</p>
+              <p>GitHub para versionamento e publicação</p>
+              <p>Ferramentas de edição como Visual Studio Code</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="portfolio">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-tag">Portfólio</p>
+            <h2>Trabalhos e atividades</h2>
+            <p class="section-note">
+              Abaixo estão alguns exemplos de atividades relacionadas aos meus estudos.
+              Ainda não publiquei os projetos pois não estão finalizados.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <span class="project-number">Projeto 01</span>
+              <h3>Página pessoal</h3>
+              <p>
+                Página criada para praticar estrutura em HTML, estilização com CSS e organização
+                do conteúdo.
+              </p>
+              <p class="project-status">Projeto usado como exemplo de atividade prática.</p>
+            </article>
+
+            <article class="project-card">
+              <span class="project-number">Projeto 02</span>
+              <h3>DigitAçao: App desenvolvido para ajudar crianças a digitar corretamente</h3>
+              <p>
+                Atividade prática do curso com foco em desenvolver uma api para alguma área da nossa sociedade.
+                Escolhi desenvolver um app para ajudar crianças da rede publica de educação a desenvolverem habilidades na digitação.
+              </p>
+              <div class="project-gallery">
+                <figure class="project-shot">
+                  <img src="imagens/DigitAcao.png" alt="Tela principal do projeto DigitAcao">
+                </figure>
+                <figure class="project-shot">
+                  <img src="imagens/DigitAcao2.png" alt="Outra tela do projeto DigitAcao">
+                </figure>
+              </div>
+              <p class="project-status">Projeto em desenvolvimento, exibido por meio de prints.</p>
+            </article>
+
+            <article class="project-card">
+              <span class="project-number">Projeto 03</span>
+              <h3>Plataforma de jogos de tabuleiro</h3>
+              <p>
+                Estou desenvolvendo, nesse projeto pessoal, uma plataforma de jogos de tabuleiro. Atualmente a plataforma conta com 9 jogos,
+                todos contam com a possibilidade de jogar 1vs1 ou 1vsCOM (Inteligencia artificial). No momento o projeto é apenas uma forma de
+                desenvolver minhas habilidades, mas futuramente posso disponibilizar para o público geral.
+              </p>
+              <div class="project-gallery">
+                <figure class="project-shot">
+                  <img src="imagens/Tabuleiro1.png" alt="Tela inicial do projeto de jogos de tabuleiro">
+                </figure>
+                <figure class="project-shot">
+                  <img src="imagens/Tabuleiro2.png" alt="Outra tela do projeto de jogos de tabuleiro">
+                </figure>
+              </div>
+              <p class="project-status">Projeto em desenvolvimento, exibido por meio de prints.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contato">
+        <div class="container contact-grid">
+          <div class="section-heading">
+            <p class="section-tag">Contato</p>
+            <h2>Contato</h2>
+            <p class="section-note">
+              Preencha o formulário ao lado caso queira deixar uma mensagem.
+            </p>
+
+            <div class="contact-info">
+              <p><strong>E-mail:</strong> wbatistam@outlook.com</p>
+              <p><strong>Cidade:</strong> Betim-MG</p>
+              <p><strong>Área de interesse:</strong> Desenvolvimento web e tecnologia</p>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" placeholder="Digite seu nome">
+              <small class="error-message" id="name-error"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" placeholder="Digite seu e-mail">
+              <small class="error-message" id="email-error"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Mensagem</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Escreva sua mensagem"
+              ></textarea>
+              <small class="error-message" id="message-error"></small>
+            </div>
+
+            <button class="button button-primary button-full" type="submit">Enviar mensagem</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="current-year"></span> Wellington Mendonça</p>
+        <a href="#inicio">Voltar ao topo</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
